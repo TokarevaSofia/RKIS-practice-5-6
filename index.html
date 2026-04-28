@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная — Кофейня</title>
+    <style>
+        .logo {
+            width: 100%;
+        }
+
+        .logo img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="assets/img/logo.png" alt="Логотип" class="logo">
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="coffee.html">Напитки</a></li>
+                <li><a href="supplements.html">Добавки</a></li>
+                <li><a href="delivery.html">Доставка</a></li>
+                <li><a href="index.html#feedback">Контакты</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="content">
+            <h1>Кофейня «KIPE Coffee»</h1>
+            <h2>Сделано с любовью...</h2>
+        </div>
+    </section>
+    <section class="advantages">
+        <div class="content">
+            <div class="advantage">
+                <img src="assets/img/icons/icon-1.png" alt="Натуральные продукты" width="100">
+                <p>Только<br>натуральные продукты</p>
+            </div>
+            <div class="advantage">
+                <img src="assets/img/icons/icon-2.jpg" alt="Свежесть" width="100">
+                <p>Только приготовленный,<br>ссвежий, вкусный ароматный кофе</p>
+            </div>
+            <div class="advantage">
+                <img src="assets/img/icons/icon-3.jpg" alt="Индивидуальный дизайн" width="100">
+                <p>Индивидуальный дизайн</p>
+            </div>
+            <div class="advantage">
+                <img src="assets/img/icons/icon-4.jpg" alt="Разнообразие вкусов" width="100">
+                <p>Разнообразие<br>вкусов в одной чашке</p>
+            </div>
+        </div>
+    </section>
+    <section class="select">
+        <div class="content">
+            <h2>А ЧЕГО ЖЕЛАЕТЕ ВЫ?</h2>
+            <div class="select_cakes">
+                <div class="select_coffee">
+                    <img src="assets/img/select-coffee-1.jpg" alt="Выбрать готовый напиток" width="200">
+                    <a href="coffee.html">ВЫБРАТЬ ГОТОВЫЙ НАПИТОК</a>
+                </div>
+                <div class="select_coffee">
+                    <img src="assets/img/select-coffee-2.jpg" alt="Создать свой напиток" width="200">
+                    <a href="index.html#feedback">СОЗДАТЬ СВОЙ НАПИТОК</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="about_wrap">
+            <div class="about_text">
+                <h2>О нашей компании</h2>
+                <p>Меня зовут София — я профессиональный бариста и хозяйка кофейни KIPE Coffee.</p>
+                <p>Мой девиз — честная и открытая работа, индивидуальный подход.</p>
+                <p>В моём кофе только натуральные ингредиенты и качественные продукты.</p>
+            </div>
+        </div>
+    </section>
+    <section class="reviews">
+        <div class="content">
+            <h2>Отзывы наших гостей</h2>
+            <div class="review">
+                <img src="assets/img/reviews/review-1.jpg" alt="Фото клиента" width="150" style="border-radius: 60%;">
+                <div class="review__text">
+                    <blockquote>Внимательное отношение к клиенту, вкуснейший кофе и приятные цены! Огромное спасибо за удовольствие! Софии творческих успехов!</blockquote>
+                </div>
+            </div>
+            <div class="review">
+                <img src="assets/img/reviews/review-2.jpg" alt="Фото клиента" width="150" style="border-radius: 60%;">
+                <div class="review__text">
+                    <blockquote>Кофе натуральный, приготовлен искусно, и подача лишь подчеркнула торжественное удовольствие! Спасибо и успехов вашему бизнесу!</blockquote>
+                </div>
+            </div>
+            <div class="review">
+                <img src="assets/img/reviews/review-3.jpg" alt="Фото клиента" width="150" style="border-radius: 50%;">
+                <div class="review__text">
+                    <blockquote>Изысканный вкус кофе не оставил равнодушным ни одного сотрудника нашего Холдинга! Огромное спасибо за настроение, сладкую жизнь и превосходный вкус!</blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="feedback" id="feedback">
+        <div class="content">
+            <h2>ГОТОВ К ЗАКАЗУ ИЛИ НЕ МОЖЕШЬ ОПРЕДЕЛИТЬСЯ?</h2>
+            <a href="tel:+79165065317">
+                <h2>ЗВОНИ! +7 (916) 506-53-17</h2>
+            </a>
+            <h2>ИЛИ ОСТАВЬ НАМ СВОЙ НОМЕР, И МЫ ПЕРЕЗВОНИМ САМИ</h2>
+            <form action="answer.html" method="">
+                <div class="form_contact">
+                    <h3>Ваши контакты</h3>
+                    
+                    <label for="name">Имя:</label>
+                    <input type="text" id="name" name="name" 
+                           placeholder="Например, Виктория"
+                           required minlength="2">
+                    
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" 
+                           placeholder="89041234567"
+                           required pattern="[0-9]{11}" 
+                           title="Введите 11 цифр телефона (например, 89041234567)">
+                </div>
+                <div class="form_download">
+                    <h3>ЕСТЬ ФОТО ПРИМЕРА?</h3>
+                    <label for="download">ЗАГРУЖАЙ ЗДЕСЬ</label>
+                    <input type="file" id="download" name="download" 
+                           accept=".png, .jpg, .jpeg">
+                </div>
+                <div class="form_submit">
+                    <input type="checkbox" id="personal" name="personal" required>
+                    <label for="personal">
+                        Я СОГЛАСЕН НА ОБРАБОТКУ ПЕРСОНАЛЬНЫХ ДАННЫХ
+                    </label>
+                    
+                    <input type="submit" value="ПООБЩАТЬСЯ">    
+                </div>
+            </form>
+        </div>  
+    </section>
+    <footer>
+        <div class="content">
+            <div class="footer__main">
+                <div class="footer_info">
+                    Кофейня «KIPE Coffee»<br>
+                    ИП Токарева С.В.<br>
+                    Все права защищены
+                </div>
+                <div class="footer_social">
+                    <p>Мы в социальных сетях</p>
+                    <a href="http://vk.com">
+                        <img src="assets/img/icons/icon-5.jpg" alt="ВКонтакте" width="50">
+                    </a>
+                    <a href="http://instagram.com">
+                        <img src="assets/img/icons/icon-6.jpg" alt="Instagram" width="50">
+                    </a>
+                </div>
+                <div class="footer_menu">
+                    <nav>
+                        <ul>
+                            <li><a href="index.html">Главная</a></li>
+                            <li><a href="coffee.html">Напитки</a></li>
+                            <li><a href="supplements.html">Добавки</a></li>
+                            <li><a href="delivery.html">Доставка</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="footer_add">
+                При создании учебного сайта использовались изображения с портала 
+                <a href="https://pixabay.com/ru/">pixabay.com</a><br>
+                Источники вдохновения: 
+                <a href="https://ru.wikipedia.org/wiki/Кофе">ru.wikipedia.org</a>, 
+                <a href="https://www.rbc.ru/wine/news/672b85529a7947fc54f9f1ec">rbc.ru</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
